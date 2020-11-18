@@ -1,8 +1,6 @@
-
-
 <details>
 <summary>
-### Tech
+Tech
 </summary>
-* [Axios vs Fetch](https://github.com/pkiop/lifemanager/wiki/Axios-vs-Fetch)
+[Axios vs Fetch](https://github.com/pkiop/lifemanager/wiki/Axios-vs-Fetch)
 </details>
