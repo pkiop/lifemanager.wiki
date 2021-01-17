@@ -16,6 +16,16 @@
 [S3 CloudFront 배포 시 새 버전이 적용 안되는 문제](https://github.com/pkiop/lifemanager/wiki/S3---CloudFront-%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EC%83%88-%EB%B2%84%EC%A0%84%EC%9D%B4-%EC%A0%81%EC%9A%A9-%EC%95%88%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)  
 
 </details>
+<details>
+
+<summary>
+😲 깨달음
+</summary>
+
+[컴포넌트 이름 정해주기의 중요성](https://github.com/pkiop/lifemanager/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%A6%84-%EC%A0%95%ED%95%B4%EC%A3%BC%EA%B8%B0%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)  
+
+
+</details>
 
 History
 </summary>
