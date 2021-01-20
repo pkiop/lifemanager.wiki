@@ -1,6 +1,6 @@
 ```js
 function Button({onclick}) {
-   const newOnclick = useCallback(onclick);
+   const newOnclick = useCallback(onclick, []);
    return (
        <button onClick={newOnclick}/>
    )
