@@ -4,7 +4,7 @@
 💻 Tech
 </summary>
 
-[Axios vs Fetch](https://github.com/pkiop/lifemanager/wiki/Axios-vs-Fetch)
+- [Axios vs Fetch](https://github.com/pkiop/lifemanager/wiki/Axios-vs-Fetch)
 </details>
 <details>
 
@@ -12,10 +12,10 @@
 📡 AWS
 </summary>
 
-[S3 이용 Deploy](https://github.com/pkiop/lifemanager/wiki/S3-%EC%9D%B4%EC%9A%A9-Deploy)  
-[CloudFront Deploy 주의할 점](https://github.com/pkiop/lifemanager/wiki/cloudfront-deploy-%EC%A3%BC%EC%9D%98%ED%95%A0-%EC%A0%90)  
-[S3 CloudFront 배포 시 새 버전이 적용 안되는 문제](https://github.com/pkiop/lifemanager/wiki/S3---CloudFront-%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EC%83%88-%EB%B2%84%EC%A0%84%EC%9D%B4-%EC%A0%81%EC%9A%A9-%EC%95%88%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)  
-[AWS AppSync Scan에서 Query 인자로 넘어온 Date로 filtering하기](https://github.com/pkiop/lifemanager/wiki/AWS-AppSync-Scan%EC%97%90%EC%84%9C-Query-%EC%9D%B8%EC%9E%90%EB%A1%9C-%EB%84%98%EC%96%B4%EC%98%A8-Date%EB%A1%9C-filtering%ED%95%98%EA%B8%B0)
+- [S3 이용 Deploy](https://github.com/pkiop/lifemanager/wiki/S3-%EC%9D%B4%EC%9A%A9-Deploy)  
+- [CloudFront Deploy 주의할 점](https://github.com/pkiop/lifemanager/wiki/cloudfront-deploy-%EC%A3%BC%EC%9D%98%ED%95%A0-%EC%A0%90)  
+- [S3 CloudFront 배포 시 새 버전이 적용 안되는 문제](https://github.com/pkiop/lifemanager/wiki/S3---CloudFront-%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EC%83%88-%EB%B2%84%EC%A0%84%EC%9D%B4-%EC%A0%81%EC%9A%A9-%EC%95%88%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C)  
+- [AWS AppSync Scan에서 Query 인자로 넘어온 Date로 filtering하기](https://github.com/pkiop/lifemanager/wiki/AWS-AppSync-Scan%EC%97%90%EC%84%9C-Query-%EC%9D%B8%EC%9E%90%EB%A1%9C-%EB%84%98%EC%96%B4%EC%98%A8-Date%EB%A1%9C-filtering%ED%95%98%EA%B8%B0)
 
 </details>
 <details>
@@ -24,9 +24,9 @@
 😲 깨달음
 </summary>
 
-[컴포넌트 이름 정해주기의 중요성](https://github.com/pkiop/lifemanager/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%A6%84-%EC%A0%95%ED%95%B4%EC%A3%BC%EA%B8%B0%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)  
-[Button onClick에 useCallback 기본으로 해뒀다가 피본점](https://github.com/pkiop/lifemanager/wiki/Button-onClick%EC%97%90-useCallback-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%ED%95%B4%EB%92%80%EB%8B%A4%EA%B0%80-%ED%94%BC%EB%B3%B8%EC%A0%90)  
-[HTTPS 인증 과정](https://github.com/pkiop/lifemanager/wiki/HTTPS-%EC%9D%B8%EC%A6%9D-%EA%B3%BC%EC%A0%95)
+- [컴포넌트 이름 정해주기의 중요성](https://github.com/pkiop/lifemanager/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%A6%84-%EC%A0%95%ED%95%B4%EC%A3%BC%EA%B8%B0%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)  
+- [Button onClick에 useCallback 기본으로 해뒀다가 피본점](https://github.com/pkiop/lifemanager/wiki/Button-onClick%EC%97%90-useCallback-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%ED%95%B4%EB%92%80%EB%8B%A4%EA%B0%80-%ED%94%BC%EB%B3%B8%EC%A0%90)  
+- [HTTPS 인증 과정](https://github.com/pkiop/lifemanager/wiki/HTTPS-%EC%9D%B8%EC%A6%9D-%EA%B3%BC%EC%A0%95)
 
 </details>
 
