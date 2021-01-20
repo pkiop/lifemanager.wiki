@@ -30,7 +30,7 @@
 
 </details>
 
-History
+## History
 </summary>
 
 [v1.5.1](https://github.com/pkiop/lifemanager/wiki/v1.5.1)  
