@@ -28,6 +28,9 @@
 - [Button onClick에 useCallback 기본으로 해뒀다가 피본점](https://github.com/pkiop/lifemanager/wiki/Button-onClick%EC%97%90-useCallback-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%ED%95%B4%EB%92%80%EB%8B%A4%EA%B0%80-%ED%94%BC%EB%B3%B8%EC%A0%90)  
 - [HTTPS 인증 과정](https://github.com/pkiop/lifemanager/wiki/HTTPS-%EC%9D%B8%EC%A6%9D-%EA%B3%BC%EC%A0%95)
 
+</details>
+<details>
+
 <summary>
 💰 기술부채
 </summary>
