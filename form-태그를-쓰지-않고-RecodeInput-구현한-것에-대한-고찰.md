@@ -1,5 +1,3 @@
-# form 태그를 쓰지 않고 RecodeInput 구현한 것에 대한 고찰
-
 ![](https://i.imgur.com/RRzTL35.png)
 
 form 태그를 사용하지 않고 RecodeInput을 구현했다. 
