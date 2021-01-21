@@ -15,8 +15,9 @@ form 태그를 사용하지 않고 RecodeInput을 구현했다.
 이유는 
 
 1. form 자체의 블랙박스가 훨씬 안정적으로 동작하게 해주기 때문에 
-2. file input 등에 활용할 수 있기 때문에
+2. file input 등 여러가지에 활용할 수 있기 때문에
 3. input submit 을 활용해서 훨씬 많은 상황에 대비 (onClick에서만 동작하는게 아니라 submit에 해당하는 여러 디바이스들을 한번에 처리할 수 있음 ex) Enter, PlayStation의 X버튼 등.. )
+4. useRef를 남발하지 않아도 되기 때문에
 
 이후에 Refectoring 해야겠다.
 
