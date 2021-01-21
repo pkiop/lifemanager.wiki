@@ -34,7 +34,7 @@
 <summary>
 💰 기술부채
 </summary>
-- [test]()
+- [form 태그를 쓰지 않고 RecodeInput 구현한 것에 대한 고찰](https://github.com/pkiop/lifemanager/wiki/form-%ED%83%9C%EA%B7%B8%EB%A5%BC-%EC%93%B0%EC%A7%80-%EC%95%8A%EA%B3%A0-RecodeInput-%EA%B5%AC%ED%98%84%ED%95%9C-%EA%B2%83%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)
 </details>
 
 ## History
