@@ -37,8 +37,10 @@
 </summary>
 
 - [form 태그를 쓰지 않고 RecodeInput 구현한 것에 대한 고찰](https://github.com/pkiop/lifemanager/wiki/form-%ED%83%9C%EA%B7%B8%EB%A5%BC-%EC%93%B0%EC%A7%80-%EC%95%8A%EA%B3%A0-RecodeInput-%EA%B5%AC%ED%98%84%ED%95%9C-%EA%B2%83%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)
-</details>
 - [AWS Amplify 사용하면 생기는 backend 코드들은 뭘까..](https://github.com/pkiop/lifemanager/wiki/AWS-Amplify-%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4-%EC%83%9D%EA%B8%B0%EB%8A%94-backend-%EC%BD%94%EB%93%9C%EB%93%A4%EC%9D%80-%EB%AD%98%EA%B9%8C)
+
+</details>
+
 
 ## History
 </summary>
