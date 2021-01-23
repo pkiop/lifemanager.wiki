@@ -30,6 +30,8 @@
 - [객체형태의 Array 를 sorting 하면 Cannot assign to read only property '2' of object '[object Array]' 에러 나는 이유](https://github.com/pkiop/lifemanager/wiki/%EA%B0%9D%EC%B2%B4%ED%98%95%ED%83%9C%EC%9D%98-Array-%EB%A5%BC-sorting-%ED%95%98%EB%A9%B4-Cannot-assign-to-read-only-property-'2'-of-object-'%5Bobject-Array%5D'-%EC%97%90%EB%9F%AC-%EB%82%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 - [0에서 23 순으로 오름차순을 4~...24...~3으로 변경하는 로직
 ](https://github.com/pkiop/lifemanager/wiki/0%EC%97%90%EC%84%9C-23-%EC%88%9C%EC%9C%BC%EB%A1%9C-%EC%98%A4%EB%A6%84%EC%B0%A8%EC%88%9C%EC%9D%84-4~...24...~3%EC%9C%BC%EB%A1%9C-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%A1%9C%EC%A7%81)
+- [객체의 동적 키 값 할당](https://github.com/pkiop/lifemanager/wiki/%EA%B0%9D%EC%B2%B4%EC%9D%98-%EB%8F%99%EC%A0%81-%ED%95%A0%EB%8B%B9-%ED%82%A4-%EA%B0%92)
+
 </details>
 <details>
 
