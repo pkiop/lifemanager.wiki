@@ -5,6 +5,8 @@
 </summary>
 
 - [Axios vs Fetch](https://github.com/pkiop/lifemanager/wiki/Axios-vs-Fetch)
+- [HTTPS 인증 과정](https://github.com/pkiop/lifemanager/wiki/HTTPS-%EC%9D%B8%EC%A6%9D-%EA%B3%BC%EC%A0%95)
+
 </details>
 <details>
 
@@ -26,7 +28,6 @@
 
 - [컴포넌트 이름 정해주기의 중요성](https://github.com/pkiop/lifemanager/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9D%B4%EB%A6%84-%EC%A0%95%ED%95%B4%EC%A3%BC%EA%B8%B0%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)  
 - [Button onClick에 useCallback 기본으로 해뒀다가 피본점](https://github.com/pkiop/lifemanager/wiki/Button-onClick%EC%97%90-useCallback-%EA%B8%B0%EB%B3%B8%EC%9C%BC%EB%A1%9C-%ED%95%B4%EB%92%80%EB%8B%A4%EA%B0%80-%ED%94%BC%EB%B3%B8%EC%A0%90)  
-- [HTTPS 인증 과정](https://github.com/pkiop/lifemanager/wiki/HTTPS-%EC%9D%B8%EC%A6%9D-%EA%B3%BC%EC%A0%95)
 - [객체형태의 Array 를 sorting 하면 Cannot assign to read only property '2' of object '[object Array]' 에러 나는 이유](https://github.com/pkiop/lifemanager/wiki/%EA%B0%9D%EC%B2%B4%ED%98%95%ED%83%9C%EC%9D%98-Array-%EB%A5%BC-sorting-%ED%95%98%EB%A9%B4-Cannot-assign-to-read-only-property-'2'-of-object-'%5Bobject-Array%5D'-%EC%97%90%EB%9F%AC-%EB%82%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 - [0에서 23 순으로 오름차순을 4~...24...~3으로 변경하는 로직
 ](https://github.com/pkiop/lifemanager/wiki/0%EC%97%90%EC%84%9C-23-%EC%88%9C%EC%9C%BC%EB%A1%9C-%EC%98%A4%EB%A6%84%EC%B0%A8%EC%88%9C%EC%9D%84-4~...24...~3%EC%9C%BC%EB%A1%9C-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%A1%9C%EC%A7%81)
