@@ -1,4 +1,6 @@
 ## v5.0
+
+### [개발 배경](https://github.com/pkiop/lifemanager/wiki/%EA%B0%9C%EB%B0%9C-%EB%B0%B0%EA%B2%BD)
 <details>
 <summary>
 💻 Tech
